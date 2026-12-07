@@ -1,0 +1,16 @@
+---
+title: "Je choisis de rayonner la lumière"
+---
+Je suis à l'intérieur d'une créature qui porte en elle les mémoires de la colonisation algérienne, les mémoires de la colonisation de la domination du pouvoir de la pensée sur lepouvoir du coeur, de la domination masculine.
+Mon corps porte en lui toutes ces mémoires de chaos, de destrcution, de haine, d'indifférence, d'arrogance.
+Je suis à l'intérieur d'une créature que nous appelons mon corps, ce corps, je le vois clairement à la lumière du jour comme une créature venant des ténébres, venant de la guerre, venant d'un passé si chargé d'histoires et de scènes tourmentées, de scènes violentes chaotiques.
+Mon corps porte en lui la volonté d'aimer un être vivant plus petit que lui, un enfant, nous nommons cela la pédophilie.
+Mon corps porte en lui la mémoire de la volonté de s'accoupler avec d'autres êtres vivants de son espèce, la zoophilie.
+Je suis un homme. Mon corps est la représentation d'un homme, d'un homme de l'humanité qui a violé tous les droits les plus fondamentaux, d'un homme qui a violé les femmes et les enfants sans aucune mesure, par pur prédation, par pur volonté de dominer l'autre.
+Mon corps est celui d'un homme qui a exercé sa domination a t'elle point qu'il s'est autoproclamé Dieu, et ses offerts les capacités de décider en son nom, et de choisir qui doit être sacrifié ou non.
+Mon corps est celui d'un homme vivant en 2026 sur la planète Terre, ayant les mémoires de tous mes ancêtres hommes et femmes ayant vécus ces scènes horribles, animales.
+Je vois aujourd'hui, à la lumière du soleil qui pénètre ma fenêtre, alors que je suis en train d'essuyer mes mains sur le torchon de la cuisine, je vois que je suis à l'intérieur de cette créature, que nous nommons humain, que nous nommons, homme. Je vois cette créature et cette créature je la juge plutôt sombre et obscur, comme une créature sortant à peine de sa grotte. C'est ainsi que je vois l'humanité aujourd'hui, depuis mon point de vue de joueur, d'âme vivant à l'intérieur d'un corps, de conscience capable de percevoir au-delà de ce que mes yeux voient, capable de percevoir la vie grâce à mon imagination et probablement grâce à des fonctionnalités de mes organes dont nous n'avons pas encore conscience collectivement.
+Je vois que je suis en train de jouer à la vie sur Terre à l'intérieur de cette créature plutôt obscures et je choisis de laisser s'exprimer la lumière qu'il y a à l'intérieur de cette créature, la lumière que je sens être au plus profond de moi, la lumière que je sens être la plus aimante, la lumière la plus proche de Dieu créant tous les mondes de tout le monde et aimant tout les mondes de tout le monde.
+Je choisis d'être un homme puissant, un homme juste, un homme aimant, un homme Beau, un homme lumineux, un homme paisible, un homme cultivant la paix, la joie, la beauté, le consentement, la justice divine, l'harmonie et l'amour.
+Qu'est-ce que je choisis d'incarner? la force obscur de cette créature, bléssé et mal à l'aise d'avoir subi autant de violence et d'avoir fait autant de violence?
+Ou la lumière de ce coeur aimant à l'intérieur de cette même créature? Ayant aidé des milliers d'autres créatures, ayant créée des milliers de façons d'aimer et de rayonner et partager l'amour?
